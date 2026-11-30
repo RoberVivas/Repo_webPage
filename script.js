@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const formMessage = document.getElementById("formMessage");
   const submitBtn = document.getElementById("submitBtn");
 
-  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxBm6GpgMt4mYccSxIKGWMHbWIlXgL7-zoFTIbKZbVvV6-vTc_pX2hgLScm-TOMVNqu7A/exec";
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyd-dm-FOyWV3HLMsdkmDg2QwRdZ7PM9b4Z0NRPOQHFSc_t6XYVeeKVrxiKPUaExk6Vaw/exec";
 
   if (contactForm) {
     contactForm.addEventListener("submit", async (e) => {
