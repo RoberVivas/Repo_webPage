@@ -1,0 +1,20 @@
+COMPUYA - SITIO WEB
+
+Archivos:
+- index.html: Inicio
+- quienes-somos.html: Historia, misión, visión y valores
+- servicios.html: Catálogo de productos y servicios
+- contacto.html: Formulario de contacto
+- styles.css: Estilos compartidos
+- script.js: Interacciones del formulario
+- assets/compuya-logo.webp: Logo original proporcionado
+
+Para visualizar:
+1. Extrae el archivo ZIP.
+2. Abre index.html en un navegador.
+3. Navega por las cuatro páginas desde el menú.
+
+IMPORTANTE:
+El formulario incluye validación en el navegador y muestra una confirmación de demostración.
+Para recibir solicitudes reales, debe conectarse a un correo o backend (por ejemplo, un endpoint propio o un servicio de formularios).
+La historia y los textos institucionales son una propuesta inicial editable; reemplázalos por la información oficial de la empresa cuando esté disponible.
